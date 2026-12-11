@@ -15,5 +15,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".RotationActivity" android:screenOrientation="portrait" android:exported="false" />
+        <activity android:name=".PulleyActivity" android:screenOrientation="portrait" android:exported="false" />
     </application>
 </manifest>
